@@ -1,8 +1,8 @@
 # TidyDrive Pocket — Privacy Policy
 
-Effective date: December 14, 2026. Publisher: Jenya Forge Software.
+Effective date: December 26, 2026. Publisher: Jenya Forge Software.
 
-TidyDrive Pocket controls a Rock device on the user's local network. It does
+TidyDrive Pocket controls a compatible device or image-factory service on the user's local network. It does
 not create accounts, show advertisements, include analytics or send usage
 telemetry, files or access keys to the publisher. We do not sell personal data.
 
@@ -29,6 +29,8 @@ You can delete cached images through the library. Deleting the app clears its
 local settings; images on the Rock remain until you remove them there. There
 is no publisher account to delete. Temporary download links allow access to
 one selected file for ten minutes; a service restart invalidates the links.
+
+Store purchases, if offered, are processed by the relevant app store under its own privacy and payment terms. This version has no in-app subscription or publisher billing account.
 
 Support and privacy requests:
 https://github.com/jenyaukraine/TidyDrive-Releases/issues
